@@ -12,4 +12,9 @@ A RAG-powered web app that lets internship cohort members ask questions about co
 
 ## Setup
 
-[Coming soon]
+```powershell
+pip install -r requirements.txt
+python -m streamlit run app.py
+```
+
+On Windows, use `python -m streamlit` if `streamlit` is not recognized (Scripts folder not on PATH).

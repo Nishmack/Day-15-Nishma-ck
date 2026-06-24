@@ -38,8 +38,10 @@ Note: `.env` is never staged; only `.env.example` is committed.
 
 ## Verify
 
-```bash
+```powershell
 git log --oneline
 ls
-streamlit run app.py
+python -m streamlit run app.py
 ```
+
+Use `python -m streamlit` on Windows when `streamlit` is not on PATH.
